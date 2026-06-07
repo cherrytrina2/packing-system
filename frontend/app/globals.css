@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --muted: 210 40% 96%;
+  --muted-foreground: 215 16% 47%;
+  --primary: 220 83% 53%;
+  --primary-foreground: 0 0% 100%;
+  --border: 214 32% 91%;
+}
+
+.dark {
+  --background: 224 35% 8%;
+  --foreground: 210 40% 98%;
+  --card: 224 30% 12%;
+  --card-foreground: 210 40% 98%;
+  --muted: 223 25% 18%;
+  --muted-foreground: 217 14% 72%;
+  --primary: 217 91% 60%;
+  --primary-foreground: 222 47% 11%;
+  --border: 223 22% 22%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background:
+    linear-gradient(135deg, rgba(37, 99, 235, 0.08), transparent 28%),
+    linear-gradient(315deg, rgba(20, 184, 166, 0.08), transparent 30%),
+    hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+button,
+input,
+select,
+textarea {
+  letter-spacing: 0;
+}
